@@ -1,0 +1,4 @@
+Operation,Count,AvgTime_ns,AvgOps
+Insert,10000,659,51.5776
+Search,100,1007,12.31
+Delete,1000,910,51.936
